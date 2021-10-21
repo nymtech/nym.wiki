@@ -2,7 +2,10 @@
 
 ## Logos
 
-<img src="https://nymtech.net/images/nav/nym-logo.svg" />
+<div>
+ <img src="https://nymtech.net/images/nav/nym-logo.svg" />
+</div>
+
 
 <br />
 <br />
