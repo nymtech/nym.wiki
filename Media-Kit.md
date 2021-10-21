@@ -2,8 +2,9 @@
 
 ## Logos
 
+<img src="https://nymtech.net/images/nav/nym-logo.svg" />
 
-![](https://nymtech.net/images/nav/nym-logo.svg | width=100)
+<img src="https://nymtech.net/favicon.svg" />
 
-![](https://nymtech.net/favicon.svg | width=100)
+
 
