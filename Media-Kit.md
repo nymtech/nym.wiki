@@ -8,9 +8,7 @@
 <br />
 <br />
 
-<img src="https://nymtech.net/favicon.svg" width="100px"/>
 
-<a href="https://nymtech.net/favicon.svg" target="_blank">Download</a>
 
 
 
