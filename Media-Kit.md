@@ -10,7 +10,7 @@
 
 <img src="https://nymtech.net/favicon.svg" width="100px"/>
 
-<a href="https://nymtech.net/favicon.svg" download>Download</a>
+<a href="https://nymtech.net/favicon.svg" download target="_blank">Download</a>
 
 
 
