@@ -3,9 +3,7 @@
 ## Logos
 
 <img src="https://nymtech.net/images/nav/nym-logo.svg" />
-<button>
-download
-</button>
+
 <br />
 <br />
 
