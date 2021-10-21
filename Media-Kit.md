@@ -4,7 +4,7 @@
 
 <img src="https://nymtech.net/images/nav/nym-logo.svg" />
 
-<img src="https://nymtech.net/favicon.svg" />
+<img src="https://nymtech.net/favicon.svg" width="100px"/>
 
 
 
